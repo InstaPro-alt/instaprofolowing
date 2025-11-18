@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstaPro | النخبة النيونية</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="cosmic-bg">
+    
+    <div class="container neon-container" id="page-container">
+
+        <h1 class="logo neon-text">InstaPro <i class="fas fa-meteor"></i></h1>
+        <p class="slogan neon-subtitle">بوابتك للنجومية الفورية. خدمات مصممة للمستقبل.</p>
+        
+        <div id="free-trial-section" class="service-section">
+            <div class="service-card neon-card">
+                
+                <div class="icon-container neon-icon-container">
+                    <div class="icon-box neon-box"><i class="fas fa-magic"></i></div>
+                </div>
+                <h3>تجربة نيون مجانية!</h3>
+                <p class="description">جرب قوة خدماتنا مع **50 متابع مضمون و 30 مشاهد مجانية** على حسابك.</p>
+                
+                <p class="delivery-time">سرعة التنفيذ: عالية (48 ساعة أو أقل).</p>
+                <div class="login-note neon-input-group">
+                    <i class="fas fa-lock neon-icon-sm"></i>
+                    <span class="lock-text">يجب **تسجيل الدخول** لتفعيل الباقة التجريبية.</span>
+                </div>
+                
+                <a href="https://instapro-alt.github.io/Insta-Pro/insta/index.html" class="btn btn-primary neon-main-btn" id="start-free-trial-btn">
+                    تفعيل التجربة الفورية
+                </a>
+                
+                <button class="btn btn-secondary neon-secondary-btn mt-10" id="scroll-to-pro-btn">تصفح الخطط النجمية</button>
+            </div>
+
+            <div class="scroll-indicator neon-scroll">
+                <i class="fas fa-arrow-down"></i>
+                <p>خطط الإقلاع للمحترفين</p>
+            </div>
+            
+        </div>
+        
+        <div class="stats-bar neon-stats-bar" id="stats-section">
+            <div class="stat-item">
+                <span class="stat-number neon-text-large" id="client-count" data-target="99" data-suffix="%">+99</span>
+                <span class="stat-label">رضا النخبة</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number neon-text-large" id="security-percent" data-target="100" data-suffix="%">100%</span>
+                <span class="stat-label">أمان البيانات</span>
+            </div>
+        </div>
+
+        <div id="pro-services-section" class="service-section"> 
+            
+            <div class="horizontal-services-wrapper">
+                <div class="service-card inner-card neon-card" id="followers-service">
+                    <div class="icon-container neon-icon-container">
+                        <div class="icon-box neon-box"><i class="fas fa-users"></i></div>
+                    </div>
+                    <h3>🚀 باقة المتابعين</h3>
+                    <p class="limit-note">الحد الأدنى: 10 | الحد الأقصى: 40k</p>
+
+                    <div class="quantity-price-row">
+                        <div class="quantity-control neon-input-control">
+                            <button class="btn btn-control minus-btn" data-target="followers-count" data-step="100">-</button>
+                            <div class="count-display neon-count" id="followers-count" data-min="10" data-max="40000" data-rate="0.03">1000</div> 
+                            <button class="btn btn-control plus-btn" data-target="followers-count" data-step="100">+</button>
+                        </div>
+                        <div class="price-display neon-price" id="followers-price">$30.00</div>
+                    </div>
+
+                    <p class="delivery-time">سرعة التنفيذ: عالية (48 ساعة أو أقل).</p>
+                    <button class="btn btn-primary neon-main-btn buy-btn">شراء الإطلاق</button>
+                </div>
+
+                <div class="service-card inner-card neon-card" id="views-service">
+                    <div class="icon-container neon-icon-container">
+                        <div class="icon-box neon-box"><i class="fas fa-video"></i></div>
+                    </div>
+                    <h3>📽️ باقة المشاهدات</h3>
+                    <p class="limit-note">الحد الأدنى: 2500 | الحد الأقصى: 50k</p>
+
+                    <div class="quantity-price-row">
+                        <div class="quantity-control neon-input-control">
+                            <button class="btn btn-control minus-btn" data-target="views-count" data-step="500">-</button>
+                            <div class="count-display neon-count" id="views-count" data-min="2500" data-max="50000" data-rate="0.02">5000</div>
+                            <button class="btn btn-control plus-btn" data-target="views-count" data-step="500">+</button>
+                        </div>
+                        <div class="price-display neon-price" id="views-price">$100.00</div>
+                    </div>
+
+                    <p class="delivery-time">سرعة التنفيذ: عالية (48 ساعة أو أقل).</p>
+                    <button class="btn btn-primary neon-main-btn buy-btn">شراء الإطلاق</button>
+                </div>
+            
+            </div>
+            
+            <div class="memberships-section">
+                <h2>⭐ خطط الترقية النجمية ⭐</h2>
+                <div class="membership-cards-wrapper">
+                    <div class="plan-card neon-card">
+                        <h4>الباقة الأسبوعية (7$)</h4>
+                        <p class="feature-highlight">1.5k متابع مقسم + دعم متواصل.</p>
+                        <p class="delivery-time">توزيع أسبوعي آلي.</p>
+                        <button class="btn btn-subscription neon-main-btn">اشترك الآن</button>
+                    </div>
+
+                    <div class="plan-card neon-card">
+                        <h4>الباقة الشهرية (15$)</h4>
+                        <p class="feature-highlight">4.5k متابع + 9.5k مشاهدة. نظام شهري متكامل.</p>
+                        <p class="delivery-time">توزيع شهري آلي.</p>
+                        <button class="btn btn-subscription neon-main-btn">اشترك الآن</button>
+                    </div>
+
+                    <div class="plan-card plan-royal neon-royal-card">
+                        <h4 class="neon-royal-text">👑 باقة المليار (110$) 👑</h4>
+                        <p class="feature-highlight">خدمات غير محدودة + **توثيق حساب مضمون**.</p>
+                        <p class="delivery-time">دعم مخصص على مدار الساعة.</p>
+                        <button class="btn btn-subscription neon-royal-btn">اطلب الباقة الماسية</button>
+                    </div>
+                </div>
+            </div>
+
+            <section class="developer-contact neon-card" id="contact-section">
+                <h3>💬 هل تحتاج دعماً فنياً مباشراً؟</h3>
+                <p>يمكنك التواصل مباشرة مع **Spy.X** للحصول على استفسارات مخصصة وخدمة عملاء فائقة.</p>
+                <a href="https://www.instagram.com/dicasdomoura?igsh=NTc4MTIwNjQ2YQ==" target="_blank" class="btn btn-contact-dev neon-contact-btn">تواصل مع المطور</a>
+            </section>
+
+        </div> </div> 
+    
+    <footer class="cosmic-footer">
+        <p>كل الحقوق محفوظة &copy; 2025 www.instagram.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
